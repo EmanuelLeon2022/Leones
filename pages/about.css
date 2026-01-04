@@ -1,0 +1,17 @@
+.logo img{
+    height: 100px;
+}
+.pages{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    width: 100%;
+}
+.desc{
+    display: flex;
+    position: relative;
+    /* top: 200px; */
+    height: auto;
+    width: 500px;
+    background-color: rgb(0, 225, 255);
+}

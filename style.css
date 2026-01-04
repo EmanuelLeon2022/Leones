@@ -1,0 +1,9 @@
+.logo img{
+    height: 100px;
+}
+.pages{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    width: 100%;
+}
